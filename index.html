@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student info</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container1">
+
+         <div class="container">
+          <h1 class="header">Student Info Management</h1>
+         <div class="form">
+            <h4 class="add">Add New Student Info</h4>
+            <div class="stu_name">
+                <div>
+<label for="name">Student Name:</label>
+<br>
+            <input type="text" id="name">
+                </div>
+            <div>
+                  <label for="roll">Roll:</label>
+                  <br>
+            <input type="number" id="roll">
+            </div>
+            </div>
+      <div class="class">
+        <div>
+                <label for="id">ID:</label>
+       <br>
+            <input type="number" id="ID">
+        </div>
+     <div>
+          
+         <label for="class">Class:</label>
+         <br>
+            <input type="text" id="class">
+     </div>
+       
+      </div>
+          <div class="age">
+            <div>
+                 <label for="age">Age:</label>
+                            <br>
+                   <input type="number" id="age">
+            </div>
+ </div>
+         
+         </div>
+           <button onclick="addStudent()">Add Student</button>
+       
+       </div>
+       <div class="display">
+        <h1>List Of Student</h1>
+        <div id="student-list">
+           <p>No Student Found</p> 
+            <!-- <p></p> -->
+
+<!-- <div class="card">
+  <div class="bg"></div>
+  <div class="blob"></div>
+</div> -->
+        </div>
+      
+       </div>
+
+    </div>
+   <script src="js/script.js"></script>
+</body>
+</html>

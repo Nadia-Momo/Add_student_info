@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sora:wght@100..800&display=swap');
+body{
+background-image: url('../images/bg_3d.jpg');
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.container{
+    width:600px;
+    height:400px;
+    padding:10px;
+    background-color: rgba(197, 112, 93, 0.721);
+  margin:0 auto;
+  border-radius: 15px;
+}
+.header{
+    text-align: center;
+color:aliceblue;
+}
+.add{
+    text-align: center;
+    color:aliceblue;
+   font-size:20px;
+   
+}
+.stu_name{
+display:flex;
+gap:20px;
+justify-content: center;
+align-items: center;
+}
+input{
+   outline: 0; 
+   height:30px;
+}
+label{
+    color:white;
+    font-size: 18px;
+    
+}
+.class{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap:20px;
+  }
+.age{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-left:-191px;
+    margin-top:10px;
+}
+button{
+    background: rgba(197, 112, 93);
+    outline:0;
+    border:0;
+    padding-top:20px;
+    padding-left:80px;
+    padding-right:80px;
+    padding-bottom: 20px;
+    color:white;
+    margin-left: 192px;
+    margin-top:10px;
+    font-weight: bold;
+   /* border:1px solid white;  */
+   box-shadow: 4px 3px 7px -3px ;
+   font-size: 17px;
+}
+.display{
+    width:600px;
+  
+    padding:10px;
+    background-color: rgba(197, 112, 93, 0.721); 
+     margin:0 auto;
+     margin-top: 5px;
+  border-radius: 15px;
+}
+.container1{
+    display:flex;
+   margin-top: 80px;
+}
+.display h1{
+    text-align: center;
+    color:aliceblue;
+}
+.display p{
+    text-align: center;
+    color:aliceblue;
+}
+
+.student-list p{
+text-align: center;
+color:aliceblue;
+}
+.student-list{
+display:flex;
+gap:5px;
+}
+.card{
+width:300px;
+height:250px;
+background-color:rgba(197, 112, 93, 0.721);
+padding: 5px;
+margin:0 auto;
+ box-shadow: 4px 3px 7px -3px aliceblue;
+ margin-top:10px;
+}
+.card h3{
+    color:aliceblue;
+    text-align: center;
+}
